@@ -1,8 +1,11 @@
 # Creational Design Patterns: A Study Guide
 
 **Student Name:** Rina Akter
+
 **Student ID:** IT24036
+
 **Course Title:** Software Engineering and Project Management  
+
 **Course Code:** ICT3106
   
 **Language used for examples:** Java 17+  
